@@ -25,10 +25,10 @@ export default function Hero() {
 
         <div className="hero-visual">
           <div className="arch arch-main">
-            <img src={PHOTOS.play} alt="Ойыншықтарға толы ойын бөлмесі" />
+            <img src={PHOTOS.hall} alt="Көк кілемі бар кең ойын залы" />
           </div>
           <div className="arch arch-small">
-            <img src={PHOTOS.entrance} alt="Балабақшаға кіреберіс" />
+            <img src={PHOTOS.gate} alt="«Али-тай» балабақшасының қақпасы" />
           </div>
           <div className="spin-badge" aria-hidden="true">
             <svg viewBox="0 0 120 120">

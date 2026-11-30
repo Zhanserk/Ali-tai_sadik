@@ -17,13 +17,15 @@ export const KINDERGARTEN = {
 };
 
 export const PHOTOS = {
-  play: '/photos/play.jpg',
-  sleep: '/photos/sleep.jpg',
-  entrance: '/photos/entrance.jpg',
-  toys: '/photos/toys.jpg',
-  corridor: '/photos/corridor.jpg',
-  lockers: '/photos/lockers.jpg',
-  groupDoor: '/photos/group-door.jpg',
+  hall: '/photos/hall-play.jpg',
+  windows: '/photos/room-windows.jpg',
+  corridor: '/photos/corridor-lockers.jpg',
+  arch: '/photos/room-arch.jpg',
+  gate: '/photos/gate.jpg',
+  beds: '/photos/beds.jpg',
+  tree: '/photos/hall-tree.jpg',
+  foyer: '/photos/foyer.jpg',
+  door: '/photos/entrance-door.jpg',
 };
 
 export const NAV = [
@@ -47,7 +49,7 @@ export const GROUPS = [
     name: 'Кіші топ',
     level: 'Кіші топ · «Құлыншақ»',
     age: '2–3 жас',
-    photo: PHOTOS.play,
+    photo: PHOTOS.windows,
     color: 'sun',
     text: 'Балабақшамен алғашқы танысу. Бейімделу кезеңі тәрбиешімен бірге ақырын әрі асықпай өтеді.',
     points: ['Сенсорлық және саусақ ойындары', 'Өз бетінше тамақтану, киіну дағдылары', 'Әуен мен қимыл сабақтары'],
@@ -56,7 +58,7 @@ export const GROUPS = [
     name: 'Ортаңғы топ',
     level: 'Ортаңғы топ · «Балапан»',
     age: '3–4 жас',
-    photo: PHOTOS.toys,
+    photo: PHOTOS.tree,
     color: 'leaf',
     text: 'Сөздік қор молаяды, алғашқы достық қалыптасады. Бала сұрақ қоюға, өз пікірін білдіруге үйренеді.',
     points: ['Тіл дамыту және көркем әдебиет', 'Сурет салу, мүсіндеу, жапсыру', 'Алғашқы математикалық ұғымдар'],
@@ -65,7 +67,7 @@ export const GROUPS = [
     name: 'Ересек топ',
     level: 'Ересек топ · «Көгершін» және «Тұлпар»',
     age: '4–5 жас',
-    photo: PHOTOS.lockers,
+    photo: PHOTOS.corridor,
     color: 'sun',
     text: 'Күрделірек тапсырмаларға дайындық: логика, санау, сөйлеу және шығармашылық дағдыларын дамыту, бірлескен ойындар.',
     points: ['Санау мен логика негіздері', 'Сөйлеу мен көркем әдебиет', 'Бірлескен ойындар мен жобалар'],
@@ -74,7 +76,7 @@ export const GROUPS = [
     name: 'Мектепалды даярлық тобы',
     level: 'Мектепалды топ · «Қарлығаш»',
     age: '5–6 жас',
-    photo: PHOTOS.corridor,
+    photo: PHOTOS.foyer,
     color: 'leaf',
     text: 'Мектепке дейінгі соңғы кезең: жазу, санау және өз бетінше жұмыс істеу дағдылары бекітіледі.',
     points: ['Қолды жазуға дайындау', 'Санау және математика негіздері', 'Дербестік пен тәртіпті дамыту'],
@@ -103,13 +105,15 @@ export const FACTS = [
 ];
 
 export const GALLERY = [
-  { src: PHOTOS.play, caption: 'Ойын бөлмесі', wide: true },
-  { src: PHOTOS.sleep, caption: 'Ұйықтау бөлмесі' },
-  { src: PHOTOS.toys, caption: 'Ойыншықтар бұрышы' },
+  { src: PHOTOS.gate, caption: 'Балабақша қақпасы' },
+  { src: PHOTOS.door, caption: 'Қош келдіңіздер' },
+  { src: PHOTOS.foyer, caption: 'Мерекелік безендірілген дәліз' },
+  { src: PHOTOS.hall, caption: 'Кең ойын залы' },
+  { src: PHOTOS.tree, caption: 'Ағаш суреті бар зал' },
   { src: PHOTOS.corridor, caption: 'Шкафшалары бар дәліз' },
-  { src: PHOTOS.lockers, caption: 'Киім ілетін бөлме' },
-  { src: PHOTOS.groupDoor, caption: '«Балдырған» тобының есігі' },
-  { src: PHOTOS.entrance, caption: 'Ғимаратқа кіреберіс' },
+  { src: PHOTOS.windows, caption: 'Жарық топ бөлмесі' },
+  { src: PHOTOS.arch, caption: 'Топ бөлмесі' },
+  { src: PHOTOS.beds, caption: 'Жиналмалы төсектер' },
 ];
 
 // Құжаттар: PDF файлдар public/docs қалтасында жатыр (аттары латын әріптерімен —

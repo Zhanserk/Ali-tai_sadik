@@ -17,7 +17,7 @@ export default function About() {
             дағды да, достық та — осы сенімнен басталады.
           </p>
           <figure className="about-photo">
-            <img src={PHOTOS.sleep} alt="Жеке төсектері бар ұйықтау бөлмесі" loading="lazy" />
+            <img src={PHOTOS.beds} alt="Жиналмалы жеке төсектері бар бөлме" loading="lazy" />
             <figcaption>Әр балаға — жеке төсек</figcaption>
           </figure>
         </div>
