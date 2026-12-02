@@ -1,10 +1,10 @@
 import { useState } from 'react';
-import { DOCS, DOC_CATEGORIES, DOC_YEARS } from '../data/site';
+import { DOCS, DOC_CATEGORIES, DOC_YEARS, DOC_DEFAULT_YEAR } from '../data/site';
 
 const ALL = 'all';
 
 export default function Docs() {
-  const [year, setYear] = useState(DOC_YEARS[0]);
+  const [year, setYear] = useState(DOC_DEFAULT_YEAR);
   const [cat, setCat] = useState(ALL);
   const [query, setQuery] = useState('');
 

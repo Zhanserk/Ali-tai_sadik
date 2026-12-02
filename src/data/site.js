@@ -120,7 +120,9 @@ export const GALLERY = [
 // кез келген хостингте дұрыс ашылу үшін)
 const d = (file) => `/docs/${file}`;
 
-export const DOC_YEARS = ['2025–2026', '2024–2025', '2023–2024'];
+export const DOC_YEARS = ['2026–2027', '2025–2026', '2024–2025', '2023–2024'];
+// Ашылғанда көрсетілетін жыл: ең толық жинақ 2025–2026-да
+export const DOC_DEFAULT_YEAR = '2025–2026';
 
 // Санаттар: құжаттың `kind` өрісі бойынша топтастырылады
 export const DOC_CATEGORIES = [
@@ -301,6 +303,38 @@ export const DOCS = [
     title: 'Қамқоршылық кеңестің құрамы',
     kind: 'Кеңес',
     files: { always: d('admin/trustee-council.pdf') },
+  },
+  {
+    title: 'Педагогикалық кеңес: жоспар, бұйрықтар мен хаттамалар (қол қойылған нұсқа)',
+    kind: 'Хаттама',
+    files: {
+      '2024–2025': d('councils/ped-council-signed-2024-2025.pdf'),
+      '2023–2024': d('councils/ped-council-signed-2023-2024.pdf'),
+    },
+  },
+  {
+    title: 'Әдістемелік кеңес: жоспар, сценарий және хаттамалар',
+    kind: 'Кеңес',
+    files: {
+      '2026–2027': d('councils/method-council-2026-2027.pdf'),
+      '2025–2026': d('councils/method-council-2025-2026.pdf'),
+      '2024–2025': d('councils/method-council-2024-2025.pdf'),
+    },
+  },
+  {
+    title: 'Өндірістік кеңес: сценарий және хаттамалар',
+    kind: 'Кеңес',
+    files: { '2026–2027': d('councils/production-council-2026-2027.pdf') },
+  },
+  {
+    title: 'Қамқоршылық кеңестің жылдық жұмыс жоспары және хаттамалары',
+    kind: 'Кеңес',
+    files: { '2025–2026': d('councils/trustee-council-plan-2025-2026.pdf') },
+  },
+  {
+    title: 'Педагогикалық әдеп кеңесі: №1 отырыс баяндамасы',
+    kind: 'Әдеп',
+    files: { '2026–2027': d('councils/ethics-council-2026-2027.pdf') },
   },
   {
     title: 'Балалардың даму диагностикасы: бастапқы (жиынтық)',
