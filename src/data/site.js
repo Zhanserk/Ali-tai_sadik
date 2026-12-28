@@ -305,6 +305,23 @@ export const DOCS = [
     files: { always: d('admin/trustee-council.pdf') },
   },
   {
+    title: 'Педагогикалық кеңес хаттамалары (мөр басылған нұсқа)',
+    kind: 'Хаттама',
+    files: {
+      '2025–2026': d('councils/ped-council-stamped-2025-2026.pdf'),
+      '2024–2025': d('councils/ped-council-stamped-2024-2025.pdf'),
+      '2023–2024': d('councils/ped-council-stamped-2023-2024.pdf'),
+    },
+  },
+  {
+    title: 'Меңгеруші жанындағы кеңес хаттамалары (мөр басылған нұсқа)',
+    kind: 'Хаттама',
+    files: {
+      '2024–2025': d('councils/head-council-stamped-2024-2025.pdf'),
+      '2023–2024': d('councils/head-council-stamped-2023-2024.pdf'),
+    },
+  },
+  {
     title: 'Педагогикалық кеңес: жоспар, бұйрықтар мен хаттамалар (қол қойылған нұсқа)',
     kind: 'Хаттама',
     files: {
